@@ -1,4 +1,4 @@
-## 项目核心亮点
+<img width="2100" height="1300" alt="心理健康AI助手技术架构全景" src="https://github.com/user-attachments/assets/0262609b-d115-4a8f-be73-b8c1975c2ead" />## 项目核心亮点
 
 - **全栈 AI 心理健康助手**：基于 Spring Boot 3 + Vue 3 前后端分离架构，面向大学生提供 AI 心理陪伴咨询、情绪日记、心理健康知识库和后台运营管理的一体化平台。
 - **DeepSeek-V3 大模型接入**：通过 Spring AI 的 OpenAI 兼容协议接入 DeepSeek-V3，模型名、API Key、Base URL 全部配置化，并开启 Tool Calling 能力，可低成本替换任意兼容模型。
@@ -17,3 +17,8 @@
 - **前端交互体验细节**：Markdown 回复渲染、打字指示器、Enter 发送与 Shift+Enter 换行、500 字限制、错误兜底和会话历史预览，贴近真实在线咨询体验。
 - **MySQL 业务数据落库**：用户、咨询会话、咨询消息、情绪日记、知识文章与分类、文件信息等核心数据统一持久化到 MySQL，为多轮对话回溯和运营统计提供可靠数据基础。
 - **模块化代码组织**：AiService、DTO、entity、mapper、service、controller、config 分层清晰，提示词、结构化输出、AI 服务与业务服务解耦，便于功能扩展与持续迭代。
+
+## 项目技术架构
+<img width="2100" height="1300" alt="心理健康AI助手技术架构全景" src="https://github.com/user-attachments/assets/f5e1aad0-ec36-41b5-8af5-86304a601a49" />
+
+
