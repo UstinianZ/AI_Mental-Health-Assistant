@@ -1,4 +1,4 @@
-<img width="2100" height="1300" alt="心理健康AI助手技术架构全景" src="https://github.com/user-attachments/assets/0262609b-d115-4a8f-be73-b8c1975c2ead" />## 项目核心亮点
+## 项目核心亮点
 
 - **全栈 AI 心理健康助手**：基于 Spring Boot 3 + Vue 3 前后端分离架构，面向大学生提供 AI 心理陪伴咨询、情绪日记、心理健康知识库和后台运营管理的一体化平台。
 - **DeepSeek-V3 大模型接入**：通过 Spring AI 的 OpenAI 兼容协议接入 DeepSeek-V3，模型名、API Key、Base URL 全部配置化，并开启 Tool Calling 能力，可低成本替换任意兼容模型。
@@ -20,5 +20,22 @@
 
 ## 项目技术架构
 <img width="2100" height="1300" alt="心理健康AI助手技术架构全景" src="https://github.com/user-attachments/assets/f5e1aad0-ec36-41b5-8af5-86304a601a49" />
+## 项目演示
+### 1.前台页面
+<img width="1917" height="858" alt="image" src="https://github.com/user-attachments/assets/3a32e1bf-4edc-4e38-a5fa-8920dd34a925" />
+<img width="1910" height="905" alt="image" src="https://github.com/user-attachments/assets/4d12c2f9-58ad-4a18-8581-562126e49949" />
+<img width="1907" height="877" alt="image" src="https://github.com/user-attachments/assets/e12e1e0e-a454-4978-9aef-7171cb3383b5" />
+<img width="1912" height="875" alt="image" src="https://github.com/user-attachments/assets/82182de2-c109-4008-a9fe-c6d00714b590" />
+<img width="1917" height="865" alt="image" src="https://github.com/user-attachments/assets/da18da38-8870-4c07-853e-ed7b26b72734" />
+<img width="1907" height="873" alt="image" src="https://github.com/user-attachments/assets/3d3c87e0-74a5-4757-9198-0839f41e54ab" />
+<img width="1181" height="825" alt="image" src="https://github.com/user-attachments/assets/285215f0-2bf5-4030-b479-4f2f25b658bb" />
+
+
+
+
+
+
+
+
 
 
