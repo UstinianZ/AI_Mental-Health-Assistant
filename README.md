@@ -26,9 +26,6 @@
 3. ⚠️本项目仅原型演示，不建议直接用于生产部署。
 
 
-## 项目技术架构
-<img width="2100" height="1300" alt="心理健康AI助手技术架构全景" src="https://github.com/user-attachments/assets/f5e1aad0-ec36-41b5-8af5-86304a601a49" />
-
 ## 项目演示
 
 ### 1.前台页面
